@@ -59,7 +59,7 @@ SQLite saves progress in `vocabulary_quest.sqlite3` next to the script. You can 
 
 ## Demo video
 
-[Watch or download the Vocabulary Quest walkthrough](demo.mp4).
+[Download the Vocabulary Quest demo (MP4)](https://raw.githubusercontent.com/tochwhy-design/CIS-117/main/final%20project/vocabulary%20quest/demo.mp4). Open the downloaded file to play it.
 
 This recording shows how to learn new words, take the quiz, and check the saved score in Vocabulary Quest.
 
