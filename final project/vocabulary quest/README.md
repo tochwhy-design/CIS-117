@@ -4,26 +4,33 @@ Choose Spanish or Chinese and practice vocabulary on a topic you enter. The Tkin
 
 ## Run the app
 
-You need Python 3.10 or newer with Tkinter and a [Gemini API key](https://aistudio.google.com/api-keys). Open a terminal in the folder that contains `vocabulary_quest.py`.
+You need Python 3.10 or newer with Tkinter and a [Gemini API key](https://aistudio.google.com/api-keys).
 
 ### macOS
 
-1. In Terminal, type `cd` and a space. Drag the project folder from Finder into Terminal, then press Return.
-2. Run this command. When you see `Gemini API key:`, paste your key. Nothing will appear on the screen after you paste it. This is normal. Press Return to continue.
+1. Open Terminal and run this command to set your Gemini API key. When you see `Gemini API key:`, paste your key and press Return. Nothing will appear as you paste. This is normal.
 
    ```sh
    export GEMINI_API_KEY="$(python3 -c 'from getpass import getpass; print(getpass("Gemini API key: "))')"
    ```
 
-3. Run the app in the same Terminal tab.
+2. Wait until the Terminal prompt shows `%` again. Then choose one way to start the app in that same tab.
 
-   ```sh
-   SSL_CERT_FILE=/etc/ssl/cert.pem python3 vocabulary_quest.py
-   ```
+**If `vocabulary quest` is on your Desktop**, run this command from any folder:
+
+```sh
+SSL_CERT_FILE=/etc/ssl/cert.pem python3 "$HOME/Desktop/vocabulary quest/vocabulary_quest.py"
+```
+
+**If you saved the project somewhere else**, type `cd` and a space, drag the project folder from Finder into Terminal, then press Return. Run this command once you are inside the project folder:
+
+```sh
+SSL_CERT_FILE=/etc/ssl/cert.pem python3 vocabulary_quest.py
+```
 
 ### Linux
 
-Set the key using the command in step 2 above, then run:
+In the project folder, set the key using the command in macOS step 1, then run:
 
 ```sh
 python3 vocabulary_quest.py
@@ -32,6 +39,8 @@ python3 vocabulary_quest.py
 If Tkinter is missing, install your distribution's `python3-tk` package.
 
 ### Windows (PowerShell 7)
+
+Open PowerShell in the project folder and run:
 
 ```powershell
 $env:GEMINI_API_KEY = Read-Host -MaskInput "Gemini API key"
@@ -52,7 +61,7 @@ SQLite saves progress in `vocabulary_quest.sqlite3` next to the script. You can 
 
 [Watch or download the Vocabulary Quest walkthrough](demo.mp4).
 
-The walkthrough shows the running Tkinter app with sample Gemini responses for Spanish food vocabulary. It demonstrates the quiz and shows that the saved lesson and score are still available after restarting the app. Live generation requires your own Gemini API key.
+This recording shows how to learn new words, take the quiz, and check the saved score in Vocabulary Quest.
 
 ## Reading the code
 
